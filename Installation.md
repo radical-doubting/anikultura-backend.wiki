@@ -9,6 +9,7 @@ The exact PHP and MariaDB versions can be found in [XAMPP 8.1.6](https://www.apa
 | Node       | `16.16.0` | `node --version`     |
 | NPM        | `8.17.0`  | `npm --version`      |
 | MariaDB    | `10.4.24` | `mysql --version`    |
+
 ## Setup using Laravel Sail
 
 -   It is recommended that you have the Ubuntu WSL2 distro.
