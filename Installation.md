@@ -9,4 +9,25 @@ The exact PHP and MariaDB versions can be found in [XAMPP 8.1.6](https://www.apa
 | Node       | `16.16.0` | `node --version`     |
 | NPM        | `8.17.0`  | `npm --version`      |
 | MariaDB    | `10.4.24` | `mysql --version`    |
+## Setup using Laravel Sail
+
+-   It is recommended that you have the Ubuntu WSL2 distro.
+-   Clone the repository in your Ubuntu folder (like `~/dev/`).
+-   Have Docker Desktop running in the background.
+-   Navigate to the repository folder and execute
+
+    ```
+    docker run --rm \
+        -u "$(id -u):$(id -g)" \
+        -v $(pwd):/var/www/html \
+        -w /var/www/html \
+        laravelsail/php81-composer:latest \
+        composer install --ignore-platform-reqs
+    ```
+
+-   Run `./vendor/laravel/sail/bin/sail build`. It will build the Docker composed images.
+-   After the images are built, run `./vendor/laravel/sail/bin/sail up` (add `-d` for detached mode).
+-   Open `anikultura-backend`, which is in Ubuntu again, using VS Code.
+-   A more detailed article is available [here](https://laravel.com/docs/9.x/sail).
+-   Done!
 
