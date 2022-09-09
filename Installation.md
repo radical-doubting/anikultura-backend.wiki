@@ -1,5 +1,3 @@
-# Installation
-
 ## Setup using XAMPP
 
 The exact PHP and MariaDB versions can be found in [XAMPP 8.1.6](https://www.apachefriends.org/download.html). If you are running a different version of a dependency, update them to the exact versions above. Having different dependency versions can create inconsistent `.lock` files.
